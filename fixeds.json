@@ -1,60 +1,60 @@
 {
   "fetchurl": {
     "https://aka.ms/vs/15/release/channel": {
-      "etag": "\"0x547E731E90567554739A2D46B5C7983408143A4B19FA397BF3324D37CB732852\"",
-      "last-modified": "Tue, 03 Nov 2026 03:17:29 GMT",
+      "etag": "\"0x4DF651676FCE8421ABB99DF0559087468D2853DE9B5A8DE3808C08FE2F052352\"",
+      "last-modified": "Tue, 01 Dec 2026 01:15:40 GMT",
       "name": "VisualStudio.15.Release.chman",
-      "sha256": "1bigxs7cl5zvwld6k3yy6yq8mp3kq30s5r26smirya81fp84sjn9",
-      "url": "https://download.visualstudio.microsoft.com/download/pr/15e9c549-f982-4bd3-aa51-9c284bb7853d/e41bffd2c124ece43b03c2c378928faf40c336a3c518dc16245d60ca235f8f8c/VisualStudio.15.Release.chman"
+      "sha256": "1b6534wj1gfxnn9d3masv7i1r555p5fp44kh85g6widw58wgjkkg",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/f81f6d44b3ea6774619665238bd7873f49a89e7583d44ac16d26c3f057e9b18b/VisualStudio.15.Release.chman"
     },
     "https://aka.ms/vs/15/release/installer": {
-      "etag": "\"0x235B314BE2FA02160ECB66005AAAA231C1033E5516EE6D904912AFA69F89C326\"",
-      "last-modified": "Tue, 03 Nov 2026 02:57:39 GMT",
+      "etag": "\"0x08D879F6D160A8E7D1CE9E856955F77D432750CE82904FEE20E8BB1CA39332B5\"",
+      "last-modified": "Tue, 01 Dec 2026 00:51:00 GMT",
       "name": "vs_installer.opc",
       "sha256": "04gnsaivm187lh2sc8av0zcgwadmcy22lihrsija14q500gw230g",
-      "url": "https://download.visualstudio.microsoft.com/download/pr/15e9c549-f982-4bd3-aa51-9c284bb7853d/0F0CC11F000593A064D419462A8467B529FED8075B21A605A40785BAA3D2F611/vs_installer.opc"
+      "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/0F0CC11F000593A064D419462A8467B529FED8075B21A605A40785BAA3D2F611/vs_installer.opc"
     },
     "https://aka.ms/vs/16/release/channel": {
-      "etag": "\"0x4903D2177C91B93F0258D231AE051FC2462595D9358132CC05C00D5D6671374E\"",
-      "last-modified": "Wed, 04 Nov 2026 04:50:36 GMT",
+      "etag": "\"0x784E8AF1622437D82050FAF97E1C5984C7DF450608169AFD4A3A620D74083593\"",
+      "last-modified": "Tue, 01 Dec 2026 02:36:57 GMT",
       "name": "VisualStudio.16.Release.chman",
-      "sha256": "14n3mhi43byxv8b2g1qhmzx0yqjrqga7r3zs2baymrrjj8ql2yjv",
-      "url": "https://download.visualstudio.microsoft.com/download/pr/9dacffc2-1f48-4c30-82da-123d3fe0e842/e08c98743534040b83cf7bcf6f0c71404ae6397d316d40da303d2f6cf75755aa/VisualStudio.16.Release.chman"
+      "sha256": "1hdr8l0paryqd5l144m47w0birjs73l8x2zssa3zqxzx1bfr5z51",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/9dfa6103-935a-41ed-96c8-2c46a53e6e9b/3ff6e16d827fd80c4e2e203db8561eff602c68b493d5d7fc804b49e6c868ce03/VisualStudio.16.Release.chman"
     },
     "https://aka.ms/vs/16/release/installer": {
-      "etag": "\"0xEBAA496A51C7DB57C00566185FB69F17EA17F9AC152722451A0004A2CBD99C13\"",
-      "last-modified": "Wed, 04 Nov 2026 04:18:59 GMT",
+      "etag": "\"0xBF37FF4F2D67CEB636AB3AB5CD62F6C50B8C58D1F900169A3B3507DF9F6E0DE0\"",
+      "last-modified": "Tue, 01 Dec 2026 02:16:45 GMT",
       "name": "vs_installer.opc",
       "sha256": "04gnsaivm187lh2sc8av0zcgwadmcy22lihrsija14q500gw230g",
-      "url": "https://download.visualstudio.microsoft.com/download/pr/9dacffc2-1f48-4c30-82da-123d3fe0e842/0F0CC11F000593A064D419462A8467B529FED8075B21A605A40785BAA3D2F611/vs_installer.opc"
+      "url": "https://download.visualstudio.microsoft.com/download/pr/9dfa6103-935a-41ed-96c8-2c46a53e6e9b/0F0CC11F000593A064D419462A8467B529FED8075B21A605A40785BAA3D2F611/vs_installer.opc"
     },
     "https://aka.ms/vs/17/release/channel": {
-      "etag": "\"0xE62F8C424A79B44BE8C57E245305EA64D52AABC067D773D1E9C40B2AFE41500E\"",
-      "last-modified": "Sat, 07 Nov 2026 07:14:41 GMT",
+      "etag": "\"0x7FC986EAAF52A68321751531FBEBEB21505709D2C08623EA4D9EAC7C1A686A60\"",
+      "last-modified": "Tue, 01 Dec 2026 05:59:41 GMT",
       "name": "VisualStudio.17.Release.chman",
-      "sha256": "1qz0qdr4pfh2jc7b00qgx02lvpi2grzfkyn1pmd98v288kffg8s4",
-      "url": "https://download.visualstudio.microsoft.com/download/pr/95995f57-8355-4ff5-8d90-a7e1669fb3b3/a788dfa3e6f50a33f7dee8396fd40d2946c69a776c0cfa5208f56d461fd1a825/VisualStudio.17.Release.chman"
+      "sha256": "0hw3g1r8mngr8ldj5w1v25dppii4di9q4hcpsanzsynk2h9mm899",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/b56fea77-2133-4e37-9404-fb00a1e401b8/cccd772af53df5ef2fae5a344d5dfec6b9e30f070008b2481c52d7aac573926b/VisualStudio.17.Release.chman"
     },
     "https://aka.ms/vs/17/release/installer": {
-      "etag": "\"0x224B742426181F832DE27790C962DA848D74CA83076ED106CDB4E265E5F54D04\"",
-      "last-modified": "Sat, 07 Nov 2026 06:25:28 GMT",
+      "etag": "\"0x340F9795FF5141DEFF8C56E5718E885370DD51C0BE33DE60B4AA5FFBD8311BC3\"",
+      "last-modified": "Tue, 01 Dec 2026 05:07:37 GMT",
       "name": "vs_installer.opc",
-      "sha256": "02kww4q2zjw66c1nb14vivx0cif15q4nkyzzid4r1xw258i95j7m",
-      "url": "https://download.visualstudio.microsoft.com/download/pr/95995f57-8355-4ff5-8d90-a7e1669fb3b3/F5C892222A82F790498BFFFB69092EC14506FA8E9B8465033386CB2F30E17C0A/vs_installer.opc"
+      "sha256": "11r7id0xpzgbxik1fc5rhjjwj3v3nw572jfvxd4qw4whhwzcrghp",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/b56fea77-2133-4e37-9404-fb00a1e401b8/17BECC3E8790138E49EBDB49710AB7630FC9A584B9301766ECEBFDDB418B2787/vs_installer.opc"
     },
     "https://aka.ms/vs/18/stable/channel": {
-      "etag": "\"0x3FDE24BD2050FBCDDA2A8AC526CD4BB392CA1FC51C758A542356B9C084D998AD\"",
-      "last-modified": "Fri, 13 Nov 2026 01:46:52 GMT",
+      "etag": "\"0x5AB75951B6DA8FDEDB4F91E38B562418F02595DD10BF8B36550EA02D628C4FE2\"",
+      "last-modified": "Thu, 03 Dec 2026 22:25:46 GMT",
       "name": "VisualStudio.18.Release.chman",
-      "sha256": "078n1hzjhhlyc06vf9cjdhpym4n52zp70r578klqaxwd7q0bx2s3",
-      "url": "https://download.visualstudio.microsoft.com/download/pr/646c5a89-4d3a-4f43-985e-9c4c6771f304/43d701483efafe057301cc5ab9567ab82967689fe70ef3c2a9917118251f6497/VisualStudio.18.Release.chman"
+      "sha256": "094cjmsmgpazwkx12ssgjd2n6lc1kmskci2kfym5qzvvrjr19zgz",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/a8fa9394-7596-49c5-908a-a6fb08c46678/944da427350fea90f81ffe8958d7bf016631e13c44b624725e0ffa4c5dc6500b/VisualStudio.18.Release.chman"
     },
     "https://aka.ms/vs/18/stable/installer": {
-      "etag": "\"0xDB783AEB0D96C21034D41E2EF60D40EFEB06DFB969F9FF244C48C0E19A9E4B5F\"",
-      "last-modified": "Fri, 13 Nov 2026 00:54:17 GMT",
+      "etag": "\"0x467F814A12E222A3AB8EE3B92FA3E7C4ED0B2AE50A51B71F6C4EE55008DD1FD2\"",
+      "last-modified": "Thu, 03 Dec 2026 21:45:01 GMT",
       "name": "vs_installer.opc",
-      "sha256": "04g3mlm60zhpidrid5b2iicy23mlj8nwk3403dmccdmhaxc7i72b",
-      "url": "https://download.visualstudio.microsoft.com/download/pr/646c5a89-4d3a-4f43-985e-9c4c6771f304/4B9C785857B036C66A1B808CC92D92B40EE1598C629516738B177E602AADE311/vs_installer.opc"
+      "sha256": "0dm1p1niw7bgz336065g9br9cw38g5iyk6j2ni84frf36ckakgbx",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/a8fa9394-7596-49c5-908a-a6fb08c46678/7DBDA92633C3654750B4429AE96379687096F24AAF1860C6F86F1D1E6DB8A136/vs_installer.opc"
     },
     "https://download.visualstudio.microsoft.com/download/pr/004c54f4-46aa-4039-8b1e-ee6b5896ff71/ae900d8e84b97523032660ba8ada048f23a757087a6f5292b5b9e3a7af9a04c3/VisualStudio.16.Release.chman": {
       "comment": "16.11.62",
@@ -3192,6 +3192,22 @@
       "sha256": "0y6llbs56p7h1jz4c47ks8lm201i3vkcr0a4apfvgw9hr33ivvb8",
       "url": "https://download.visualstudio.microsoft.com/download/pr/9b646c0b-a685-43ee-afa9-d8a12417dffd/d884d76dab31b2d579f21beff699692dbe9caa3431146fd2ea28fc65daefe32e/VisualStudio.vsman"
     },
+    "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/ac56ad596f4c680734e759aba92d9aca97c68d6f3b4e926a4b69c697e0e42c43/VisualStudio.vsman": {
+      "comment": "15.9.86",
+      "etag": "\"0xC1F7D6D7EC6BDA1DD93B72B14074C8130055E9EAB3BF85B66FCB52F9134765CB\"",
+      "last-modified": "Tue, 01 Dec 2026 01:15:40 GMT",
+      "name": "VisualStudio.vsman",
+      "sha256": "0nz793kaa6rchqdhklxxc469sarg4qkphkm8051bxd2y95ql4wi8",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/ac56ad596f4c680734e759aba92d9aca97c68d6f3b4e926a4b69c697e0e42c43/VisualStudio.vsman"
+    },
+    "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/f81f6d44b3ea6774619665238bd7873f49a89e7583d44ac16d26c3f057e9b18b/VisualStudio.15.Release.chman": {
+      "comment": "15.9.86",
+      "etag": "\"0x4DF651676FCE8421ABB99DF0559087468D2853DE9B5A8DE3808C08FE2F052352\"",
+      "last-modified": "Tue, 01 Dec 2026 01:15:40 GMT",
+      "name": "VisualStudio.15.Release.chman",
+      "sha256": "1b6534wj1gfxnn9d3masv7i1r555p5fp44kh85g6widw58wgjkkg",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/f81f6d44b3ea6774619665238bd7873f49a89e7583d44ac16d26c3f057e9b18b/VisualStudio.15.Release.chman"
+    },
     "https://download.visualstudio.microsoft.com/download/pr/9dacffc2-1f48-4c30-82da-123d3fe0e842/42474461a80f0ceb489e53cb395fccb1dc3af0646dc5a6fe04fc59e59920eddc/VisualStudio.vsman": {
       "comment": "16.11.63",
       "etag": "\"0x31F5764CFF797C2F7DECC09CC24A6A1DA24A76681E331292FBC5A858F23B27BA\"",
@@ -3239,6 +3255,22 @@
       "name": "VisualStudio.15.Release.chman",
       "sha256": "0yigc0dmjxdv5ld796h18yxwbl2nj6whz1rfgzqg07y66r4nfsjr",
       "url": "https://download.visualstudio.microsoft.com/download/pr/9dda1e7c-39a2-4291-8ae8-0b9e054097d0/f5d577aa40f80ab2dfab218a6e1460fcca57a386c847ab8f27badfd3a134b41b/VisualStudio.15.Release.chman"
+    },
+    "https://download.visualstudio.microsoft.com/download/pr/9dfa6103-935a-41ed-96c8-2c46a53e6e9b/058a4ec1f0743bccc871b17b3a13e2fe35c2182a5f7dc0efc7cee8bc05e9245d/VisualStudio.vsman": {
+      "comment": "16.11.64",
+      "etag": "\"0x71DF3013A6DCF56B0D49F9B49052BB31FE672E3E0EFFF8575173E6428A117399\"",
+      "last-modified": "Tue, 01 Dec 2026 02:36:57 GMT",
+      "name": "VisualStudio.vsman",
+      "sha256": "14x54dg0xrmi6l2w9nrbg774yyiwjfm407f7ar3jhzj84dddhchq",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/9dfa6103-935a-41ed-96c8-2c46a53e6e9b/058a4ec1f0743bccc871b17b3a13e2fe35c2182a5f7dc0efc7cee8bc05e9245d/VisualStudio.vsman"
+    },
+    "https://download.visualstudio.microsoft.com/download/pr/9dfa6103-935a-41ed-96c8-2c46a53e6e9b/3ff6e16d827fd80c4e2e203db8561eff602c68b493d5d7fc804b49e6c868ce03/VisualStudio.16.Release.chman": {
+      "comment": "16.11.64",
+      "etag": "\"0x784E8AF1622437D82050FAF97E1C5984C7DF450608169AFD4A3A620D74083593\"",
+      "last-modified": "Tue, 01 Dec 2026 02:36:57 GMT",
+      "name": "VisualStudio.16.Release.chman",
+      "sha256": "1hdr8l0paryqd5l144m47w0birjs73l8x2zssa3zqxzx1bfr5z51",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/9dfa6103-935a-41ed-96c8-2c46a53e6e9b/3ff6e16d827fd80c4e2e203db8561eff602c68b493d5d7fc804b49e6c868ce03/VisualStudio.16.Release.chman"
     },
     "https://download.visualstudio.microsoft.com/download/pr/9e5046bb-ab15-4a45-9546-cbabed333482/61fdd086e90e2fdfb0def3eb0894dd108341a6fd5cd8e870be262efeb179ea13/VisualStudio.vsman": {
       "comment": "17.12.4",
@@ -3383,6 +3415,22 @@
       "name": "VisualStudio.vsman",
       "sha256": "0l9a88267hcgva96vr2bw6rnxdlwrwbng1707ipas3awvq4sq0vm",
       "url": "https://download.visualstudio.microsoft.com/download/pr/a828c407-9597-4bb0-9b8f-7d2a1d0a5d5f/ca95361fdadfdff6e1b37482c36b6aced3bb72f68cffa979ac4aa79f3f3ca70e/VisualStudio.vsman"
+    },
+    "https://download.visualstudio.microsoft.com/download/pr/a8fa9394-7596-49c5-908a-a6fb08c46678/915b7345fe24531dd63852ced815557f02f14798ba0395c5b94b0f973db088bc/VisualStudio.vsman": {
+      "comment": "18.13.0",
+      "etag": "\"0xFFBC161F4DE60E4EAD10B5A2B473DE35843C6D4BCD1418A16A3A516B6E1A1E13\"",
+      "last-modified": "Thu, 03 Dec 2026 22:25:46 GMT",
+      "name": "VisualStudio.vsman",
+      "sha256": "0bgs3ijr2sjh723jdgmjl6696w3r2dxhpajgzbhfmlzl81hhk3p2",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/a8fa9394-7596-49c5-908a-a6fb08c46678/915b7345fe24531dd63852ced815557f02f14798ba0395c5b94b0f973db088bc/VisualStudio.vsman"
+    },
+    "https://download.visualstudio.microsoft.com/download/pr/a8fa9394-7596-49c5-908a-a6fb08c46678/944da427350fea90f81ffe8958d7bf016631e13c44b624725e0ffa4c5dc6500b/VisualStudio.18.Release.chman": {
+      "comment": "18.13.0",
+      "etag": "\"0x5AB75951B6DA8FDEDB4F91E38B562418F02595DD10BF8B36550EA02D628C4FE2\"",
+      "last-modified": "Thu, 03 Dec 2026 22:25:46 GMT",
+      "name": "VisualStudio.18.Release.chman",
+      "sha256": "094cjmsmgpazwkx12ssgjd2n6lc1kmskci2kfym5qzvvrjr19zgz",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/a8fa9394-7596-49c5-908a-a6fb08c46678/944da427350fea90f81ffe8958d7bf016631e13c44b624725e0ffa4c5dc6500b/VisualStudio.18.Release.chman"
     },
     "https://download.visualstudio.microsoft.com/download/pr/a95b7880-2074-4c46-bdbf-e1b8c547ac60/10095e8b50d68877a4eb36f78971efaf816ecc04ef73c168ba25125e71e64070/VisualStudio.18.Release.chman": {
       "comment": "18.7.1",
@@ -3607,6 +3655,22 @@
       "name": "VisualStudio.vsman",
       "sha256": "03bi730xy57q2l3zh4fd8z3csgniql9gr00yv9ww6x4wgfn5mrbg",
       "url": "https://download.visualstudio.microsoft.com/download/pr/b4db4ac4-8183-4dfb-b6db-c7a289006e39/aec9d295b507694428fd684cb44ac15633ecea555348e4e6cadbdb1079e28d45/VisualStudio.vsman"
+    },
+    "https://download.visualstudio.microsoft.com/download/pr/b56fea77-2133-4e37-9404-fb00a1e401b8/9dd1e539adfb60e19ec4c2f259efdd42ce0f3e6314a607d5d6fe9b1ca0f460d2/VisualStudio.vsman": {
+      "comment": "17.14.46",
+      "etag": "\"0x8978AE04987542B0D8D73ABC51D7AE6EE93C0796135D22D188DF71350ACFF381\"",
+      "last-modified": "Tue, 01 Dec 2026 05:59:41 GMT",
+      "name": "VisualStudio.vsman",
+      "sha256": "0wh3x85m24wjhb79046xfadhwa3id4m14px1x8glwx09bwjgfc6w",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/b56fea77-2133-4e37-9404-fb00a1e401b8/9dd1e539adfb60e19ec4c2f259efdd42ce0f3e6314a607d5d6fe9b1ca0f460d2/VisualStudio.vsman"
+    },
+    "https://download.visualstudio.microsoft.com/download/pr/b56fea77-2133-4e37-9404-fb00a1e401b8/cccd772af53df5ef2fae5a344d5dfec6b9e30f070008b2481c52d7aac573926b/VisualStudio.17.Release.chman": {
+      "comment": "17.14.46",
+      "etag": "\"0x7FC986EAAF52A68321751531FBEBEB21505709D2C08623EA4D9EAC7C1A686A60\"",
+      "last-modified": "Tue, 01 Dec 2026 05:59:41 GMT",
+      "name": "VisualStudio.17.Release.chman",
+      "sha256": "0hw3g1r8mngr8ldj5w1v25dppii4di9q4hcpsanzsynk2h9mm899",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/b56fea77-2133-4e37-9404-fb00a1e401b8/cccd772af53df5ef2fae5a344d5dfec6b9e30f070008b2481c52d7aac573926b/VisualStudio.17.Release.chman"
     },
     "https://download.visualstudio.microsoft.com/download/pr/b763973d-da6e-4025-834d-d8bc48e7d37f/81eb5576c4f6514b8744516eac345f5bb062723cec3dbd36aba0594a50482ef3/VisualStudio.vsman": {
       "comment": "16.11.8",
