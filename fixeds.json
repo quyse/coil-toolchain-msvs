@@ -43,18 +43,18 @@
       "url": "https://download.visualstudio.microsoft.com/download/pr/818333a1-5ddd-4c7f-90ab-8c5c9d9fe944/E7559620711505FA0814C234DBF750A9485120DD27C95297DE2DB947230D9AAB/vs_installer.opc"
     },
     "https://aka.ms/vs/18/stable/channel": {
-      "etag": "\"0x93C24C007B7022646060C1FB58F3C75C557D9F37467CAF16536580D283EEB79B\"",
-      "last-modified": "Fri, 11 Dec 2026 12:51:42 GMT",
+      "etag": "\"0x6AFA8415EFC1C0896A47EB4B1045E5596F991EFAB8ED4023799C9EC1711BE733\"",
+      "last-modified": "Tue, 15 Dec 2026 04:16:32 GMT",
       "name": "VisualStudio.18.Release.chman",
-      "sha256": "1kg374kp5lwvc12jxvvpf55cvj0hf649f908k6z3xsn3ldfqbai0",
-      "url": "https://download.visualstudio.microsoft.com/download/pr/18746c57-ad0d-4e09-afa4-bf2531c3244f/3766df659205ac22c627d38b24e7657d9af8fd4891c0c62b5f778047eec58c94/VisualStudio.18.Release.chman"
+      "sha256": "09yx85wsjicnib2rv18kdgs29k4jr1lp6khbl1is6204djvwdgxl",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/9c7f87fc-cb71-46b9-8031-d25fdb20ff5a/91ee9180c4de34c95db745767583cc920a6c81eeb1ef651aec62caeaa2117c37/VisualStudio.18.Release.chman"
     },
     "https://aka.ms/vs/18/stable/installer": {
-      "etag": "\"0x8F2EC01636E6FAAEC82B3AE52277EC550CFEF26B8997D680A9E13FA04581191D\"",
-      "last-modified": "Fri, 11 Dec 2026 12:06:00 GMT",
+      "etag": "\"0xC7C7A69EAD48E7F4CE6DCF29CB9B533314B4E5C9FB91B5EBE916DDF6E815FAB0\"",
+      "last-modified": "Tue, 15 Dec 2026 03:29:46 GMT",
       "name": "vs_installer.opc",
-      "sha256": "0lkz4wlpwsv47b3jdv2gawqmm4aiyg0yai91yhsy264hbbw6ngq3",
-      "url": "https://download.visualstudio.microsoft.com/download/pr/18746c57-ad0d-4e09-afa4-bf2531c3244f/033F6BF85A9018E135F42145E5C1F351915A31574FEC26C73A646B7E29277F52/vs_installer.opc"
+      "sha256": "0i2n4v3xkban6ihg6fvpc4chh9ilb79msai9m6s1pqfzhlv881mb",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/9c7f87fc-cb71-46b9-8031-d25fdb20ff5a/AB06843685DFE11BB4A9292A5DD3593426081961773BF3603456ADD9C7265644/vs_installer.opc"
     },
     "https://download.visualstudio.microsoft.com/download/pr/004c54f4-46aa-4039-8b1e-ee6b5896ff71/ae900d8e84b97523032660ba8ada048f23a757087a6f5292b5b9e3a7af9a04c3/VisualStudio.16.Release.chman": {
       "comment": "16.11.62",
@@ -3255,6 +3255,22 @@
       "name": "VisualStudio.15.Release.chman",
       "sha256": "1b6534wj1gfxnn9d3masv7i1r555p5fp44kh85g6widw58wgjkkg",
       "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/f81f6d44b3ea6774619665238bd7873f49a89e7583d44ac16d26c3f057e9b18b/VisualStudio.15.Release.chman"
+    },
+    "https://download.visualstudio.microsoft.com/download/pr/9c7f87fc-cb71-46b9-8031-d25fdb20ff5a/91ee9180c4de34c95db745767583cc920a6c81eeb1ef651aec62caeaa2117c37/VisualStudio.18.Release.chman": {
+      "comment": "18.13.2",
+      "etag": "\"0x6AFA8415EFC1C0896A47EB4B1045E5596F991EFAB8ED4023799C9EC1711BE733\"",
+      "last-modified": "Tue, 15 Dec 2026 04:16:32 GMT",
+      "name": "VisualStudio.18.Release.chman",
+      "sha256": "09yx85wsjicnib2rv18kdgs29k4jr1lp6khbl1is6204djvwdgxl",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/9c7f87fc-cb71-46b9-8031-d25fdb20ff5a/91ee9180c4de34c95db745767583cc920a6c81eeb1ef651aec62caeaa2117c37/VisualStudio.18.Release.chman"
+    },
+    "https://download.visualstudio.microsoft.com/download/pr/9c7f87fc-cb71-46b9-8031-d25fdb20ff5a/f20d9f1ee37641a79e4ae049ae4fbb8727d65aee2837e5609caf84623d8bb70f/VisualStudio.vsman": {
+      "comment": "18.13.2",
+      "etag": "\"0x37AB79CB15DBAFCF0BAF4F759DF227F56E5ED5822B126B276AD23AC47B2CA6AE\"",
+      "last-modified": "Tue, 15 Dec 2026 04:16:32 GMT",
+      "name": "VisualStudio.vsman",
+      "sha256": "17y2vynr89g5mdbxbq13fir3gf9barffxjp3y76iaff6656z30iz",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/9c7f87fc-cb71-46b9-8031-d25fdb20ff5a/f20d9f1ee37641a79e4ae049ae4fbb8727d65aee2837e5609caf84623d8bb70f/VisualStudio.vsman"
     },
     "https://download.visualstudio.microsoft.com/download/pr/9dacffc2-1f48-4c30-82da-123d3fe0e842/42474461a80f0ceb489e53cb395fccb1dc3af0646dc5a6fe04fc59e59920eddc/VisualStudio.vsman": {
       "comment": "16.11.63",
